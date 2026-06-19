@@ -1,0 +1,15 @@
+# Don't ship build artifacts / deps into the build context.
+**/node_modules
+**/.next
+**/__pycache__
+**/*.pyc
+**/.venv
+**/venv
+.git
+.gitignore
+**/.DS_Store
+
+# Editor files
+**/.vscode
+**/.idea
+**/*.swp

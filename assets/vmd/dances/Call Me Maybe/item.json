@@ -1,0 +1,14 @@
+﻿{
+  "name":"Call Me Maybe",
+  "kind":"dance",
+  "type":"vmd",
+  "isFile":true,
+  "src":"Call Me Maybe1.vmd",
+  "audio":"Call Me Maybe.wav",
+  "properties":[],
+  "tag":"vmd",
+  "delay":"0",
+  "initialRotation":"0",
+  "loop":true,
+  "ec":true
+}

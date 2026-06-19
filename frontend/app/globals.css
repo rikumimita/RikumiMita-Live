@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* App font stack (no network fetch — uses rounded system fonts where available) */
+  --font-app: "Quicksand", "Segoe UI Rounded", "SF Pro Rounded", ui-rounded,
+    "Segoe UI", system-ui, sans-serif;
+
+  /* Chroma key for greenscreen mode (overridden at runtime by the store) */
+  --chroma: #00ff00;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  /* Transparent by default so the avatar composites cleanly inside an OBS
+     browser source. Background themes are rendered by the <Background />
+     component; the body itself stays transparent. */
+  background: transparent;
+  color: #f6f1ff;
+  font-family: var(--font-app);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Thin themed scrollbars for chat / panels */
+.thin-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 126, 182, 0.45);
+  border-radius: 999px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Frosted panel used by chat + overlays — slightly stronger blur + a subtle
+   inner ring so panels read as "above" the avatar (streamer overlay style). */
+.glass {
+  background: var(--tw-glass, rgba(20, 16, 32, 0.72));
+  backdrop-filter: blur(18px) saturate(1.3);
+  -webkit-backdrop-filter: blur(18px) saturate(1.3);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* Soft neon text glow helper */
+.text-glow {
+  text-shadow: 0 0 10px currentColor, 0 0 20px rgba(255, 126, 182, 0.35);
+}
+
+/* Utility: hide an element from layout when overlays are off but keep mounted */
+.overlay-hidden {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Keyboard-key styling used in panels (free-cam hints, shortcuts) */
+kbd {
+  font-family: var(--font-app);
+  font-weight: 600;
+  font-size: 0.7rem;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Subtle animated gradient border for the inset cam (streamer facecam look) */
+@keyframes cam-border-pulse {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(255, 126, 182, 0.4), 0 0 18px rgba(255, 126, 182, 0.25); }
+  50% { box-shadow: 0 0 0 1px rgba(255, 126, 182, 0.7), 0 0 28px rgba(255, 126, 182, 0.4); }
+}
+.cam-inset-glow {
+  animation: cam-border-pulse 3.2s ease-in-out infinite;
+}
+
+/* Shared input style used by settings panels */
+.input {
+  width: 100%;
+  border-radius: 0.5rem;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.35rem 0.5rem;
+  color: white;
+  outline: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  font-family: var(--font-app);
+  font-size: 0.875rem;
+}
+.input:focus {
+  box-shadow: inset 0 0 0 1px #ff7eb6;
+}
+
+/* ── Overlay themes ──────────────────────────────────────────────────────
+   The data-overlay-theme attribute on <html> switches the accent colors
+   used by all overlay elements. 'off' = no theming (clean for OBS). */
+
+/* CUTE — Rikumi's default: pink/teal neon, hearts */
+[data-overlay-theme="cute"] {
+  --overlay-accent: #ff7eb6;
+  --overlay-accent-2: #3fd9d0;
+  --overlay-glow: rgba(255, 126, 182, 0.35);
+}
+
+/* GOTH — purple, candles, moon */
+[data-overlay-theme="goth"] {
+  --overlay-accent: #a06bff;
+  --overlay-accent-2: #c4a7ff;
+  --overlay-glow: rgba(160, 107, 255, 0.4);
+}
+[data-overlay-theme="goth"] .glass {
+  background: rgba(20, 12, 30, 0.78);
+  border-color: rgba(160, 107, 255, 0.18);
+}
+
+/* COZY — amber, warm */
+[data-overlay-theme="cozy"] {
+  --overlay-accent: #ffc878;
+  --overlay-accent-2: #ff9a52;
+  --overlay-glow: rgba(255, 200, 120, 0.32);
+}
+
+/* NEON — cyberpunk pink/cyan */
+[data-overlay-theme="neon"] {
+  --overlay-accent: #ff2a8a;
+  --overlay-accent-2: #00e5ff;
+  --overlay-glow: rgba(255, 42, 138, 0.4);
+}

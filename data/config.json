@@ -1,0 +1,182 @@
+{
+  "version": 9,
+  "tts": {
+    "engine": "dot-tts",
+    "edge_voice": "en-US-AnaNeural",
+    "kokoro_url": "http://kokoro:8880",
+    "kokoro_voice": "af_heart",
+    "kokoro_speed": 1.0,
+    "dot_tts_url": "http://tts:8810",
+    "reference_audio": "/assets/voices/RikumiMita-Short.wav",
+    "volume": 1.0,
+    "muted": false
+  },
+  "avatar": {
+    "vrm_path": "/assets/models/RikumiMita-O5-H1-N1-S1.vrm",
+    "outfits_dir": "/assets/outfits",
+    "current_outfit": "default",
+    "animation_speed": 1.0,
+    "idle_behavior_enabled": true,
+    "idle_interval_min_s": 8,
+    "idle_interval_max_s": 25,
+    "idle_motions": [
+      "breath",
+      "look_around",
+      "shift_weight",
+      "head_tilt"
+    ],
+    "idle_dance_chance": 0.0
+  },
+  "camera": {
+    "angle": "full",
+    "free_camera": false,
+    "auto_cycle": false,
+    "auto_cycle_interval_s": 15,
+    "zoom": 1.0,
+    "pan_x": 0.0,
+    "pan_y": 0.0
+  },
+  "overlays": {
+    "enabled": false,
+    "theme": "off",
+    "show_top_hud": false,
+    "show_chat": true,
+    "show_corner_cam": false,
+    "show_voice_indicator": false,
+    "show_event_popups": false,
+    "show_stream_deck": false,
+    "show_controls_bar": true,
+    "alert_popup_duration_ms": 4500,
+    "alert_popup_position": "center"
+  },
+  "background": {
+    "theme": "transparent",
+    "chroma_color": "#00FF00",
+    "custom_url": "",
+    "custom_type": "image"
+  },
+  "autonomous": {
+    "enabled": true,
+    "min_interval_s": 45,
+    "max_interval_s": 90,
+    "first_tick_delay_s": 12,
+    "topics": [
+      "music",
+      "zachary",
+      "comfort",
+      "goth",
+      "thanks",
+      "joke",
+      "dance",
+      "realness",
+      "chat_checkin",
+      "synth_tip",
+      "loneliness",
+      "neon_aesthetic",
+      "outfit",
+      "viewer_shoutout"
+    ]
+  },
+  "alerts": {
+    "new_subscriber": [
+      "bounce",
+      "yay",
+      "wave"
+    ],
+    "resubscriber": [
+      "heart_hands",
+      "bow"
+    ],
+    "gift_sub": [
+      "heart_hands",
+      "yay"
+    ],
+    "mass_gift_sub": [
+      "surprise",
+      "bounce",
+      "yay"
+    ],
+    "new_follower": [
+      "wave",
+      "nod"
+    ],
+    "raid": [
+      "dance",
+      "wave",
+      "bounce"
+    ],
+    "donation": [
+      "bow",
+      "heart_hands"
+    ],
+    "hype_train_start": [
+      "bounce",
+      "clap"
+    ],
+    "hype_train_level_up": [
+      "clap",
+      "yay"
+    ],
+    "channel_point_redemption": [
+      "nod",
+      "wink"
+    ],
+    "first_chatter": [
+      "wave",
+      "wink"
+    ],
+    "user_return": [
+      "wave",
+      "heart_hands"
+    ]
+  },
+  "obs": {
+    "enabled": false,
+    "ws_url": "ws://obs:4455",
+    "password": "",
+    "whitelist": [
+      "SetCurrentScene",
+      "GetSceneList",
+      "GetInputList",
+      "SetSceneItemEnabled",
+      "StartOutput",
+      "StopOutput"
+    ]
+  },
+  "streamerbot": {
+    "enabled": false,
+    "ws_url": "ws://streamerbot:8080",
+    "whitelist": [
+      "GetActions",
+      "DoAction",
+      "GetEvents"
+    ]
+  },
+  "llm": {
+    "backend": "hermes",
+    "hermes_url": "http://hermes:8000/v1",
+    "hermes_model": "hermes3",
+    "hermes_api_key": "rikumi-local",
+    "openrouter_api_key": "",
+    "openrouter_model": "anthropic/claude-3.5-sonnet",
+    "lm_studio_url": "http://localhost:1234/v1",
+    "ollama_url": "http://ollama:11434",
+    "ollama_model": "hermes3",
+    "max_tokens": 400,
+    "temperature": 0.85
+  },
+  "music": {
+    "volume": 0.7,
+    "muted": false
+  },
+  "dances": {
+    "enabled": true
+  },
+  "motions": {
+    "enabled": true
+  },
+  "chat_grouping": {
+    "window_ms": 1200,
+    "max_group_size": 6
+  }
+}

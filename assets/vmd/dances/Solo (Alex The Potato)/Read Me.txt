@@ -1,0 +1,19 @@
+RULES:
+
+You MAY:
+-Edit the camera (in case the models are too short/tall)
+-Edit the motion (to fit the models in case of a height/bone difference)
+but DO NOT REDISTRIBUTE EDITED FILES!
+
+You MAY NOT:
+-Redistrbute edits to camera/motion (without specific permission from me, Alex)
+-Steal the motion/claim it as your own
+
+Anything else, just ask^^
+
+Honestly, it's that simple, so if we use it fairly, then I won't have a problem^^
+
+Have fun :D
+
+Credit: Alex The Potato (originally BouldersRolling)
+

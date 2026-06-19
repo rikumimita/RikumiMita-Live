@@ -1,0 +1,364 @@
+{
+    "TimelineTime": 300,
+    "StageIndex": 5,
+    "StageFilePath": "",
+    "CharPath": [
+        "Z:\\Documents\\Windows Documents\\Richetoku\\Streaming\\Users\\RikumiMita\\Assets\\Avatar\\RikumiMita-O4-H1-N1.vrm",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+    ],
+    "CharTransform": [
+        {
+            "CharPos": {
+                "x": 0.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+            },
+            "CharRot": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "CharScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            }
+        },
+        {
+            "CharPos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CharRot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "CharScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            }
+        },
+        {
+            "CharPos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CharRot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "CharScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            }
+        },
+        {
+            "CharPos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CharRot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "CharScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            }
+        },
+        {
+            "CharPos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CharRot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "CharScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            }
+        },
+        {
+            "CharPos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CharRot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "CharScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            }
+        },
+        {
+            "CharPos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CharRot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "CharScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            }
+        },
+        {
+            "CharPos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CharRot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "CharScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            }
+        }
+    ],
+    "CharEnableLip": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+    ],
+    "VideoClipDataList": [],
+    "CameraClipDataList": [
+        {
+            "pos": {
+                "x": -10.2744140625,
+                "y": 0.0
+            },
+            "name": "CloseShot",
+            "clipTime": 254.7331085205078,
+            "cameraIndex": 0,
+            "LookCharacter": "VRM0",
+            "LookAtPoint": "null",
+            "CameraOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CameraRot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "CharFacialExpression": 1,
+            "pp": false,
+            "lipSyncToggles": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+            ],
+            "windToggles": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+            ],
+            "lookAtToggles": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+            ],
+            "changeStageEnable": false,
+            "stageIndex": 0
+        }
+    ],
+    "AudioClipDataList": [
+        {
+            "pos": {
+                "x": -51.1689453125,
+                "y": 0.0001220703125
+            },
+            "name": "Teach me! the lyric of magic!.wav",
+            "clipTime": 255.0850067138672
+        }
+    ],
+    "_charAnimaTracks": [
+        {
+            "CharctersAnimationClips": [
+                {
+                    "pos": {
+                        "x": -17.4501953125,
+                        "y": 0.0
+                    },
+                    "name": "Teach me! the lyric of magic!_B.vmd",
+                    "clipTime": 254.0
+                }
+            ]
+        },
+        {
+            "CharctersAnimationClips": []
+        },
+        {
+            "CharctersAnimationClips": []
+        },
+        {
+            "CharctersAnimationClips": []
+        },
+        {
+            "CharctersAnimationClips": []
+        },
+        {
+            "CharctersAnimationClips": []
+        },
+        {
+            "CharctersAnimationClips": []
+        },
+        {
+            "CharctersAnimationClips": []
+        }
+    ],
+    "ParticleClipDataList": [],
+    "PropsDataList": [],
+    "postProcessProperty": {
+        "bloomProperty": {
+            "threshold": 0.6000000238418579,
+            "intensity": 0.5,
+            "scatter": 0.5,
+            "tint": {
+                "r": 1.0,
+                "g": 0.7877358198165894,
+                "b": 0.9929056167602539,
+                "a": 1.0
+            },
+            "clamp": 5.0,
+            "active": false
+        },
+        "dopProperty": {
+            "focusDistance": 6.0,
+            "focusLenght": 162.0,
+            "aperture": 20.600000381469728,
+            "bladeCount": 6.0,
+            "bladeCurvature": 0.5600000023841858,
+            "bladeRotation": 20.0,
+            "active": false,
+            "autoFocus": true
+        },
+        "colorAdjProperty": {
+            "postExposure": 0.0,
+            "contrast": 5.0,
+            "colorFilter": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "hueShift": 0.0,
+            "saturation": 10.0,
+            "active": true
+        },
+        "liftGammaGainProperty": {
+            "lift": {
+                "x": 0.9388633966445923,
+                "y": 0.9729317426681519,
+                "z": 1.0,
+                "w": -0.016863403841853143
+            },
+            "gamma": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0,
+                "w": -0.10118044912815094
+            },
+            "gain": {
+                "x": 0.9280107617378235,
+                "y": 0.895440399646759,
+                "z": 1.0,
+                "w": -0.13490727543830872
+            },
+            "active": false
+        },
+        "whiteBalanceProperty": {
+            "temperature": 0.0,
+            "tint": 0.0,
+            "active": false
+        },
+        "ambientOcclusionProPerty": {
+            "intensity": 0.0,
+            "radius": 0.25,
+            "radiusPixels": 16.0,
+            "baseColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "active": false
+        },
+        "vignetteProPerty": {
+            "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "intensity": 0.0,
+            "smoothness": 1.0,
+            "Rounded": false,
+            "active": false
+        }
+    }
+}

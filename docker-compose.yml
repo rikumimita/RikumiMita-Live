@@ -1,0 +1,178 @@
+# Rikumi Mita — full stack (v3).
+#
+# Services:
+#   - ollama       : LLM provider (runs Hermes 3 model weights)
+#   - hermes       : Hermes Agent — the AI (skill match + memory + LLM call)
+#   - tts          : Dot-TTS — voice cloning with Rikumi's reference audio
+#   - backend      : FastAPI WebSocket + REST API server
+#   - frontend     : Next.js 14 app — avatar, chat, overlays, camera
+#
+# Volumes:
+#   - ./data    → /data/hermes    (skills + memories + config.json)
+#   - ./assets  → /assets          (VRM models + voice samples + outfits)
+#   - ./TTS     → /data            (Dot-TTS voices + HF model cache)
+#
+# Usage:
+#   docker compose up --build
+#   open http://localhost:3000
+
+services:
+  # ── LLM provider (Ollama running Hermes 3 model weights) ──────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: rikumi-ollama
+    restart: unless-stopped
+    environment:
+      OLLAMA_MODELS: /root/.ollama/models
+      OLLAMA_HOST: 0.0.0.0:11434
+    volumes:
+      - ollama-models:/root/.ollama
+    ports:
+      - "11434:11434"
+    healthcheck:
+      test: ["CMD-SHELL", "ollama list >/dev/null 2>&1 || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+
+  ollama-init:
+    image: ollama/ollama:latest
+    container_name: rikumi-ollama-init
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-hermes3}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        echo "[ollama-init] pulling model $$OLLAMA_MODEL (this can take several minutes on first run)…"
+        ollama pull $$OLLAMA_MODEL
+        echo "[ollama-init] done."
+    restart: "no"
+
+  # ── Hermes Agent — the AI (always used for AI calls) ──────────────────────
+  hermes:
+    build:
+      context: .
+      dockerfile: hermes/Dockerfile
+    container_name: rikumi-hermes
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      HERMES_DATA_DIR: /data/hermes
+      HERMES_HOST: 0.0.0.0
+      HERMES_PORT: 8000
+      HERMES_API_KEY: ${HERMES_API_KEY:-rikumi-local}
+      LLM_PROVIDER: ollama
+      LLM_BASE_URL: http://ollama:11434/v1
+      LLM_MODEL: ${OLLAMA_MODEL:-hermes3}
+      LLM_API_KEY: ollama
+    volumes:
+      - ./data:/data/hermes
+      - ./assets:/assets:ro
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  # ── Dot-TTS (voice cloning with reference audio) ──────────────────────────
+  # Dot-TTS uses the dots.tts-soar model for high-quality voice cloning.
+  # Upload Rikumi's reference audio once → all subsequent synth uses her voice.
+  # API: POST /v1/audio/speech (OpenAI-compatible) + POST /v1/voices/clone
+  # Requires GPU.
+  tts:
+    build:
+      context: ./services/tts
+      dockerfile: Dockerfile
+    image: rikumimita/dot-tts:latest
+    container_name: rikumi-tts
+    restart: unless-stopped
+    environment:
+      DOT_TTS_PORT: "8810"
+      TTS_API_KEY: ${TTS_API_KEY:-}
+      DOT_TTS_API_KEY: ${DOT_TTS_API_KEY:-}
+      DOT_TTS_MODEL: ${DOT_TTS_MODEL:-rednote-hilab/dots.tts-soar}
+      DOT_TTS_NUM_STEPS: ${DOT_TTS_NUM_STEPS:-10}
+      DOT_TTS_WHISPER_MODEL: ${DOT_TTS_WHISPER_MODEL:-base}
+    volumes:
+      # Persist cloned reference voices + the downloaded HF model cache.
+      - ./TTS/voices:/data/voices
+      - ./TTS/hf:/data/hf
+      - ./assets/voices:/data/reference:ro
+    ports:
+      - "8810:8810"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8810/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+
+  # ── Backend (FastAPI WebSocket + REST API) ───────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: rikumi-backend
+    restart: unless-stopped
+    depends_on:
+      hermes:
+        condition: service_healthy
+      tts:
+        condition: service_healthy
+    environment:
+      AI_BACKEND_DEFAULT: hermes
+      HERMES_DATA_DIR: /data/hermes
+      ASSETS_DIR: /assets
+      HOST: 0.0.0.0
+      WS_PORT: 8765
+    volumes:
+      - ./data:/data/hermes
+      - ./assets:/assets:ro
+    ports:
+      - "8765:8765"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8765/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  # ── Frontend (Next.js 14) ────────────────────────────────────────────────
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        NEXT_PUBLIC_WS_URL: ${NEXT_PUBLIC_WS_URL:-ws://localhost:8765}
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8765}
+    container_name: rikumi-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    volumes:
+      - ./assets:/app/public/assets:ro
+    ports:
+      - "3000:3000"
+
+volumes:
+  hermes-data:
+    driver: local
+  ollama-models:
+    driver: local

@@ -1,0 +1,37 @@
+{
+  "name": "rikumimita-live-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RikumiMita-Live — AI VTuber frontend (animated avatar, chat, TTS, streaming-event reactions). Pass 1: frontend-first, runs with zero external setup.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.5.3",
+    "@pixiv/three-vrm-animation": "^3.5.3",
+    "@types/three": "^0.169.0",
+    "framer-motion": "^11.11.17",
+    "mmd-parser": "^1.0.4",
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-markdown": "^9.0.1",
+    "remark-gfm": "^4.0.0",
+    "three": "^0.169.0",
+    "zustand": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,11 @@
+# Dot-TTS server dependencies.
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+httpx>=0.27.0
+soundfile>=0.12.0
+numpy>=1.26.0
+python-multipart>=0.0.9
+torch>=2.1.0
+torchaudio>=2.1.0
+transformers>=4.40.0
+accelerate>=0.20.0

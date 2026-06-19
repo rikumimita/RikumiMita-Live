@@ -1,0 +1,166 @@
+{
+  "description": "Curated list of popular MMD dances suitable for a VTuber/eGirl streamer. Download the .vmd files from the listed sources, place them in subfolders of assets/vmd/dances/ (one subfolder per dance, containing motion.vmd + optional audio.mp3/wav), then run: python scripts/scan-assets.py",
+  "recommended_dances": [
+    {
+      "name": "World is Mine",
+      "slug": "world-is-mine",
+      "description": "Classic Hatsune Miku dance — iconic, recognizable, great for VTuber audiences.",
+      "source": "Search 'MMD World is Mine motion DL' on YouTube or DeviantArt (all-of-mmd gallery)",
+      "difficulty": "medium",
+      "vibe": "iconic, confident, diva"
+    },
+    {
+      "name": "Tell Your World",
+      "slug": "tell-your-world",
+      "description": "Gentle, emotional dance — perfect for tender moments and music talk.",
+      "source": "Search 'MMD Tell Your World motion DL' on YouTube or Tumblr (mmdmotiondl)",
+      "difficulty": "easy",
+      "vibe": "tender, heartfelt, musical"
+    },
+    {
+      "name": "Gimme×Gimme",
+      "slug": "gimme-x-gimme",
+      "description": "Energetic duo dance — works great as a solo performance with attitude.",
+      "source": "Search 'MMD Gimme Gimme motion DL' on DeviantArt",
+      "difficulty": "medium",
+      "vibe": "energetic, playful, flirty"
+    },
+    {
+      "name": "Rolling Girl",
+      "slug": "rolling-girl",
+      "description": "Vocaloid classic with expressive upper-body motion — good for emotional streams.",
+      "source": "Search 'MMD Rolling Girl motion DL' on DeviantArt (MichuBoi has a F2nd edition)",
+      "difficulty": "medium",
+      "vibe": "emotional, expressive, vocaloid"
+    },
+    {
+      "name": "Luka Luka Night Fever",
+      "slug": "luka-luka-night-fever",
+      "description": "High-energy disco-style dance — great for hype moments and celebrations.",
+      "source": "Search 'MMD Luka Luka Night Fever motion DL' on YouTube or DeviantArt",
+      "difficulty": "hard",
+      "vibe": "energetic, disco, hype"
+    },
+    {
+      "name": "Melt",
+      "slug": "melt",
+      "description": "Sweet, romantic dance — perfect for shy/tender emotional moments.",
+      "source": "Search 'MMD Melt motion DL' on DeviantArt or Tumblr",
+      "difficulty": "easy",
+      "vibe": "sweet, romantic, shy"
+    },
+    {
+      "name": "Electric Angel",
+      "slug": "electric-angel",
+      "description": "Upbeat, cheerful dance — great default dance for greeting new viewers.",
+      "source": "Search 'MMD Electric Angel motion DL' on YouTube",
+      "difficulty": "easy",
+      "vibe": "cheerful, upbeat, cute"
+    },
+    {
+      "name": "PoPiPo",
+      "slug": "popipo",
+      "description": "Silly vegetable juice dance — perfect for playful/joke moments.",
+      "source": "Search 'MMD PoPiPo motion DL' on DeviantArt",
+      "difficulty": "easy",
+      "vibe": "silly, playful, meme"
+    },
+    {
+      "name": "Galaxias",
+      "slug": "galaxias",
+      "description": "Space-themed elegant dance — fits Rikumi's goth/neon aesthetic.",
+      "source": "Search 'MMD Galaxias motion DL' on Tumblr or DeviantArt",
+      "difficulty": "medium",
+      "vibe": "elegant, space, goth"
+    },
+    {
+      "name": "Kuma Bear",
+      "slug": "kuma-bear",
+      "description": "Cute bear dance — adorable for playful/chat interaction moments.",
+      "source": "Search 'MMD Kuma Bear motion DL' on YouTube",
+      "difficulty": "easy",
+      "vibe": "cute, playful, simple"
+    },
+    {
+      "name": "Shake It",
+      "slug": "shake-it",
+      "description": "Energetic pop dance — good for raid welcomes and celebration moments.",
+      "source": "Search 'MMD Shake It motion DL' on DeviantArt",
+      "difficulty": "medium",
+      "vibe": "energetic, pop, celebration"
+    },
+    {
+      "name": "Love Dance",
+      "slug": "love-dance",
+      "description": "Romantic, gentle dance — perfect for subscriber thank-yous and heart-hands moments.",
+      "source": "Search 'MMD Love Dance motion DL' on Tumblr",
+      "difficulty": "easy",
+      "vibe": "romantic, gentle, grateful"
+    }
+  ],
+  "recommended_idle_motions": [
+    {
+      "name": "Idle Sway",
+      "description": "Gentle side-to-side sway — already implemented as 'shift_weight'",
+      "builtin": true
+    },
+    {
+      "name": "Look Around",
+      "description": "Head turns to look at different parts of the room — already implemented",
+      "builtin": true
+    },
+    {
+      "name": "Head Tilt",
+      "description": "Head tilts curiously — already implemented",
+      "builtin": true
+    },
+    {
+      "name": "Breath",
+      "description": "Deep breath cycle — already implemented",
+      "builtin": true
+    },
+    {
+      "name": "Wave",
+      "description": "Simple hand wave — already available as a gesture clip",
+      "builtin": true,
+      "source_clip": "wave"
+    },
+    {
+      "name": "Yawn",
+      "description": "Yawning motion — good for late-night streams. Download from DeviantArt.",
+      "source": "Search 'MMD yawn motion DL' on DeviantArt"
+    },
+    {
+      "name": "Stretch",
+      "description": "Arm stretch — good for morning/returning streams. Download from DeviantArt.",
+      "source": "Search 'MMD stretch motion DL' on DeviantArt"
+    }
+  ],
+  "download_sources": [
+    {
+      "name": "DeviantArt - All-of-MMD Motion DL Gallery",
+      "url": "https://www.deviantart.com/all-of-mmd/gallery/42715790/motion-dl",
+      "description": "787+ motion downloads — the largest collection"
+    },
+    {
+      "name": "Tumblr - MMD Motion Downloads",
+      "url": "https://mmdmotiondl.tumblr.com",
+      "description": "Hard-to-find motion downloads, organized by song"
+    },
+    {
+      "name": "YouTube - MMD Motion DL Playlist",
+      "url": "https://www.youtube.com/playlist?list=PLQb4XbwXBITChb81qHEZZE3AQk9Linp6G",
+      "description": "Free motion downloads with video previews"
+    },
+    {
+      "name": "BOOTH.pm",
+      "url": "https://booth.pm/en/browse/MMD",
+      "description": "Japanese marketplace — many free + paid MMD motions"
+    },
+    {
+      "name": "LearnMMD.com",
+      "url": "https://learnmmd.com",
+      "description": "Tutorials + download projects for beginners"
+    }
+  ]
+}

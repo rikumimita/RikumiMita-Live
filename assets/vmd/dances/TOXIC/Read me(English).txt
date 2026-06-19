@@ -1,0 +1,109 @@
+﻿TOXIC Dance Motion  Creator HIKO
+http://www.nicovideo.jp/watch/sm24754758
+================================
+
+Thank you for downloading this data file. This motion data(The Data) is created by HIKO (The Creator) 
+that was traced from the dance motion of the Dance Centre Myway's video (https://www.youtube.com/watch?v=Taj3l9DLELw)
+
+
+
+＜＜　Terms of the Use　＞＞
+
+Please respect and not let the Singer, the Modeler, the Dance Center Myway, or the related persons in trouble.
+Always check with the most up-to-date README. 
+In the event of any conflict between the Japanese and English version,
+the Japanese version shall prevail.
+The Creator shall have no liability for any trouble incurred by users as a result of the use..
+
+■ YOU CAN DO 
+
+・Use The Data and create the movie or the picture in only these applications such as MMD, MMM, nanoem, MMDAI, PMDE and PMXE.
+・Post the work on the websites like niconico and You Tube.
+・Change or adjust The Data or the camera motion
+that is included in this file.
+
+■ YOU CAN NOT DO 
+
+・Convert The Data into into any other Format except .pmd, .pmx, .x or .vmd Format.
+・Re-distribute, trade The Data.
+・Use for Commercial , Political or Religious use.
+・Use for the Niconisolid site.
+・Use The Data for 3D printer. 
+・Display any kind of R-18 expressions such as Porn, Grotesque and Violent or any scenes which is contrary to morality or public order.　
+(Sexy expression is acceptable but not the Porn!)
+Declare yourself as The Creator of this model data.
+
+
+
+<< About this file >>
+
+1.Dance Motion (Levi)*
+2.Dance Motion (Romano)*
+3.Dance Motion (Miku)*
+4.Lip Sunc (No song)**
+5. Eye motion
+6. Eye motion(adjusted)***
+7. Basic Face motion****
+8. Gift folder( Camera motion + Levi Eye motion)*****
+
+*Their "Center" position is slightly different,
+ please choose the suitable one for your model. 
+
+** It looks like singing, but it's only "A" lip motions.
+ ( Lip sync. of the song is distributed by Sameta Tiramisu at http://www.nicovideo.jp/watch/sm24847583 )
+Please choose only one of the two!
+
+*** Adjusted one. Please use in case if 5. doesn't suit your model's eye ball movement.
+
+**** For your reference only. That was used in the movie sm24754758
+
+*****It contains camera for 3 models. The camera was set for output size 1280x650. The initial position details of  models are follows;
+The left model : Bone(X -13, Z9) Angle (Y -25) 
+The right model: Bone(X13, Z9) Angle (Y 25)
+
+
+
+<< Tip of the Use >>
+
+● Bones 
+
+The MUST bones are  such as ;
+  - Jyouhanshin(UpperBody)2
+  -  Arm Twist
+ (Finger Sum0 and Toe EX are also used )
+
+If your model misses these MUST bones, please use PMX/PMD Editor's plug-in and add them before the use.
+For your reference : Soboro
+ http://www.nicovideo.jp/watch/sm14956092
+
+
+● Dance Motion
+
+Please adjust The Data for your model as much as you can.
+In case of the angle problem, I recommend you to change the Center position a bit lower or to left/right
+
+It's also the solution to adjust the camera work in order to hide the certain non-adjustable movement
+
+
+
+<< Messages >>
+
+In case of the use or the post, please put the credit as follows;
+
+  Motion Tracer : HIKO 
+  Motion Dancers : Dance Center Myway, Kiev
+
+I hope you enjoy these motions.
+
+
+
+**************************************************
+
+HIKO, The Creator
+http://www.nicovideo.jp/watch/sm24754758
+http://www.nicovideo.jp/user/2105168
+https://www.youtube.com/channel/UCAzB5aXh0nR_0LIwvogj0Tw
+Twitter : @fukiru
+Mail:hikonekommd@gmail.com
+
+

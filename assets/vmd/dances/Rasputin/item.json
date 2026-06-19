@@ -1,0 +1,14 @@
+﻿{
+  "name":"Rasputin",
+  "kind":"dance",
+  "type":"vmd",
+  "isFile":true,
+  "src":"Rasputin.vmd",
+  "audio":"MMD Rasputin Motion.mp3",
+  "properties":[],
+  "src2":"Rasputin 2.vmd",
+  "delay":"0",
+  "initialRotation":"0",
+  "loop":true,
+  "ec":true
+}

@@ -1,0 +1,9 @@
+# Hermes Agent server dependencies.
+# FastAPI + uvicorn for the OpenAI-compatible HTTP API.
+# httpx for the upstream LLM provider call (Ollama by default).
+# No ML deps here — the LLM runs in the Ollama container.
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+httpx>=0.27.0,<0.29.0
+python-multipart>=0.0.9

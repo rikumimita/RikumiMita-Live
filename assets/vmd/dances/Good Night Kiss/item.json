@@ -1,0 +1,15 @@
+﻿{
+  "name":"Good Night Kiss",
+  "kind":"dance",
+  "type":"vmd",
+  "isFile":true,
+  "src":"Motion.vmd",
+  "audio":"Jun Hyo Seong - Good-Night Kiss.wav",
+  "properties":[],
+  "tag":"vmd",
+  "delay":"0",
+  "initialRotation":"0",
+  "loop":true,
+  "disabledIK":false,
+  "ec":true
+}
